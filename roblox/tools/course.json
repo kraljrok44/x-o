@@ -1,0 +1,56 @@
+{
+ "note": "Course in studs: +X forward, +Y up, +Z right. dir=+1: the surf face looks toward +Z (rider strafes toward -Z). zHigh/topY: the slope's high edge.",
+ "tiltDeg": 50,
+ "slopeWidth": 150,
+ "length": 200,
+ "thick": 6,
+ "platform": {
+  "x0": -100,
+  "x1": 0,
+  "z0": -60,
+  "z1": 40,
+  "top": 300
+ },
+ "spawn": [
+  -80,
+  303,
+  -30
+ ],
+ "sections": [
+  {
+   "x0": 0,
+   "dir": 1,
+   "zHigh": -60,
+   "topY": 300,
+   "zTarget": -25
+  },
+  {
+   "x0": 214,
+   "dir": 1,
+   "zHigh": -60,
+   "topY": 272,
+   "zTarget": 20
+  },
+  {
+   "x0": 428,
+   "dir": -1,
+   "zHigh": 100,
+   "topY": 244,
+   "zTarget": 45
+  },
+  {
+   "x0": 642,
+   "dir": 1,
+   "zHigh": -20,
+   "topY": 184,
+   "zTarget": 15
+  }
+ ],
+ "finish": {
+  "x0": 856,
+  "x1": 956,
+  "z0": -60,
+  "z1": 160,
+  "top": 60
+ }
+}
